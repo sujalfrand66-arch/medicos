@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Cart | Parmarth Medicos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-soft">
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon" style="background:#0E5E4E;"><i class="fas fa-plus"></i></div>
+      <div class="logo-text">
+        <span class="logo-name">Parmarth <span>Medicos</span></span>
+        <span class="logo-tag">Your Health, Our Priority</span>
+      </div>
+    </a>
+    <div class="search-bar">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="Search medicines..." />
+      <button>Search</button>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="cart.html" style="color:var(--primary-color)" class="cart-link">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Cart</span>
+        <span class="cart-count">0</span>
+      </a>
+      <a href="https://wa.me/919251771518" class="btn-primary btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<div class="page-header">
+    <div class="container">
+        <h1>Your Cart</h1>
+        <p>Review your items and place order directly via WhatsApp</p>
+    </div>
+</div>
+
+<div class="container cart-layout">
+    <div class="cart-items" id="cart-items-container">
+        <!-- Cart items will be injected here by script.js -->
+    </div>
+
+    <div class="cart-summary">
+        <h3 style="margin-bottom:20px;">Order Summary</h3>
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="summary-row">
+            <span>Delivery</span>
+            <span style="color:var(--primary-color);">TBD</span>
+        </div>
+        <div class="summary-row summary-total">
+            <span>Total Estimated</span>
+            <span id="cart-total">₹0</span>
+        </div>
+        <button id="checkout-wa-btn" class="btn-primary btn-whatsapp" style="width:100%; margin-top:20px; font-size:1.1rem; padding:15px;">
+            <i class="fab fa-whatsapp"></i> Checkout via WhatsApp
+        </button>
+        <p style="font-size:0.8rem; color:var(--text-gray); margin-top:10px; text-align:center;">You will be redirected to WhatsApp to send your order details to Parmarth Medicos.</p>
+    </div>
+</div>
+
+<footer class="footer">
+  <!-- Same Footer -->
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;">
+      <p>© 2024 Parmarth Medicos. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
